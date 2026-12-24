@@ -1,0 +1,5 @@
+Marque
+
+Music made with ElevenLabs, for use in this game only.
+three.js, (c) 2010-2026 three.js authors, MIT licence: https://threejs.org
+Jost typeface, (c) indestructible type*, SIL Open Font Licence 1.1: https://openfontlicense.org
