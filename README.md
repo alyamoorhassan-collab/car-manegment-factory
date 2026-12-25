@@ -10,7 +10,7 @@ It is 1975. You have one hall, a few engineers and an empty shell. Build cars, e
 - Engines designed piece by piece, running in 3D
 - Wind tunnel, crash test and test track
 - Fifteen rival makers, factories, research, advertising, investors and a stock market
-- Races you can watch or drive
+- Build touring cars, prototypes and single-seaters, then watch the race from the pit wall or drive it yourself
 - Music that changes with the years
 
 Plays in the browser, on phone and computer. Your game is saved on your own device.
